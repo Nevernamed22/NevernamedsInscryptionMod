@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/scylla_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/scylla_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/scylla_emission.png"),
+                defaultEvolutionName: "Skylla"
                 );
         }
     }

@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { },
                 specialAbilities: new List<SpecialTriggeredAbility>() { AbsorbOtherCards.ability },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/theflesh_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/theflesh_emission.png"),
+                defaultEvolutionName: "Spreading Flesh"
                 );
         }
     }

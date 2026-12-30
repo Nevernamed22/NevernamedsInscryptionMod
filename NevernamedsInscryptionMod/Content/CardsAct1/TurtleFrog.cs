@@ -22,9 +22,9 @@ namespace NevernamedsInscryptionMod
                 description: "The stoic Turtle Frog betrays few signs of weakness with it's powerful posture.",
                 bloodCost: 0,
                 bonesCost: 5,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/turtlefrog.png"),
                 abilities: new List<Ability>() { Sturdy.ability },
                 tribes: new List<Tribe>() { Tribe.Reptile },
+                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/turtlefrog.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/turtlefrog_emission.png")
                 );
         }

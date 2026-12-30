@@ -29,7 +29,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { HaunterCustom.ability, },
                 tribes: new List<Tribe>() { },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/spectraltarsier_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Phantasm Tarsier"
                 );
         }
     }

@@ -20,7 +20,7 @@ namespace NevernamedsInscryptionMod
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
                 CardTemple.Nature,
                 description: "A strange creature. It snarls like a dog, but walks upon cloven hooves.",
-                bonesCost: 4,
+                bonesCost: 5,
                 //energyCost: 2,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/theow.png"),
                 abilities: new List<Ability>() { Ability.StrafeSwap },

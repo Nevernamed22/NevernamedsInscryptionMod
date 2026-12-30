@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/blasttermite_pixel.png"),
                 abilities: new List<Ability>() { Ability.LatchExplodeOnDeath },
                 tribes: new List<Tribe>() { Tribe.Insect },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blasttermite_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blasttermite_emission.png"),
+                defaultEvolutionName: "Blaster Mite"
                 );
         }
     }

@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/loris.png"),
                 abilities: new List<Ability>() { Ability.GuardDog, Ability.DebuffEnemy },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/loris_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/loris_emission.png"),
+                defaultEvolutionName: "Mr. Loris"
                 );
         }
     }

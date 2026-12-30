@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kingcrab.png"),
                 abilities: new List<Ability>() { Ability.SplitStrike, Snip.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kingcrab_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kingcrab_emission.png"),
+                defaultEvolutionName: "Emperor Crab"
                 );
         }
     }

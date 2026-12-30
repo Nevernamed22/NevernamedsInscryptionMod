@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Hooved },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/pygarg_emission.png"),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Pygargantuan"
                 );
         }
     }

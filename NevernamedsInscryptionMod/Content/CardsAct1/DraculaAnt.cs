@@ -29,7 +29,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                specialAbilities: new List<SpecialTriggeredAbility> { SpecialTriggeredAbility.Ant },
                variableStat: SpecialStatIcon.Ants,
-                traits: new List<Trait>() { Trait.Ant }
+                traits: new List<Trait>() { Trait.Ant },
+                defaultEvolutionName: "Nosferatu Ant"
                );
         }
     }

@@ -24,10 +24,6 @@ namespace NevernamedsInscryptionMod
             };
 
 
-
-            // Load the image into a Texture2D object
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bugbear.png");
-
             // Add the card
             CardSetupUtility.NewCard("Nevernamed Bugbear",
                 "Bugbear",
@@ -35,16 +31,17 @@ namespace NevernamedsInscryptionMod
                 4,
                 metaCategories,
                 CardTemple.Nature,
-                description: "The horrifying Bugbear. No creatures wish to remain in it's presence.",
+                description: "The horrifying Bugbear. No creatures wish to remain in its presence.",
                 bloodCost: 3,
                 bonesCost: 0,
                 appearanceBehaviour: appearanceBehaviour,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("bugbear")),
                 abilities: new List<Ability>() { Fearsome.ability },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bugbear_emission.png"),
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/bugbear_pixel.png"),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("bugbear", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("bugbear")),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                tribes : new List<Tribe>() { Tribe.Insect }
+                tribes : new List<Tribe>() { Tribe.Insect },
+                defaultEvolutionName: "Bigbugbear"
                 );
         }
     }

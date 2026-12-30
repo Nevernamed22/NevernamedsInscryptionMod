@@ -30,7 +30,7 @@ namespace NevernamedsInscryptionMod
                 );
 
             CardSetupUtility.NewCard("Nevernamed EagerHatcling",
-                "Eager Hatcling",
+                "Eager Hatchling",
                 0,
                 1,
                 new List<CardMetaCategory> { CardMetaCategory.Rare },

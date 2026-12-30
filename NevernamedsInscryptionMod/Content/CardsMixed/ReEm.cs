@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Hooved },
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/reem_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/reem_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Unicorn"
                 );
         }
     }

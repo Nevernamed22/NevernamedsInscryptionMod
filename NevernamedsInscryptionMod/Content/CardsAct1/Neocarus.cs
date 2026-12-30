@@ -22,8 +22,8 @@ namespace NevernamedsInscryptionMod
                 description: "This little mite used to haunt all manner of caves...",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus_emission.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus", true)),
                 abilities: new List<Ability>() { TransformerCustom.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 transformerForm: "BeastNevernamed NeocarusTwo"
@@ -38,8 +38,8 @@ namespace NevernamedsInscryptionMod
                 description: "This little mite used to haunt all manner of caves...",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus_emission.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus", true)),
                 abilities: new List<Ability>() { TransformerCustom.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 transformerForm: "BeastNevernamed NeocarusThree"
@@ -54,8 +54,8 @@ namespace NevernamedsInscryptionMod
                 description: "This little mite used to haunt all manner of caves...",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/neocarus_emission.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("neocarus", true)),
                 abilities: new List<Ability>() { TransformerCustom.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 transformerForm: "BeastNevernamed Neocarus"

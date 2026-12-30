@@ -23,7 +23,7 @@ namespace NevernamedsInscryptionMod
                 12,
                 new List<CardMetaCategory> { CardMetaCategory.Rare },
                 CardTemple.Nature,
-                description: "It's sheer vastness far surpasses most other earthly beasts...",
+                description: "Its sheer vastness far surpasses most other earthly beasts...",
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() {  },
@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/titanicisopod_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/titanicisopod_emission.png"),
+                defaultEvolutionName: "Eclipsing Isopod"
                 );
         }
     }

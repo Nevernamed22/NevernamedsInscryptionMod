@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gastricbrooder.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gastricbrooder_emission.png"),
                 abilities: new List<Ability>() { Expulsion.ability },
-                tribes: new List<Tribe>() { Tribe.Reptile }
+                tribes: new List<Tribe>() { Tribe.Reptile },
+                defaultEvolutionName: "Broodmother"
                 );
             inf.SetExtendedProperty("ExpulsionOverride", "Tadpole");
         }

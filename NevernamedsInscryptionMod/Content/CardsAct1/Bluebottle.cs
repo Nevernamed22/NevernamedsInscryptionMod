@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() {  },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/bluebottle_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bluebottle_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bluebottle_emission.png"),
+                defaultEvolutionName: "Bluerbottle"
                 );
         }
     }

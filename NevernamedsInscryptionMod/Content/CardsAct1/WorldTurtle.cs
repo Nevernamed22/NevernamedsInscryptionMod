@@ -55,7 +55,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { GraveyardShift.ability, Ability.MadeOfStone },
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { Tribe.Reptile },
-                defaultFrozenCard: "BeastNevernamed WorldTurtle2"
+                defaultFrozenCard: "BeastNevernamed WorldTurtle2",
+                defaultEvolutionName: "Worldly Turtle"
                 );
         }
     }

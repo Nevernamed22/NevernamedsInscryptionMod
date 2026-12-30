@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                   appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                   tribes: new List<Tribe>() { Tribe.Insect },
                   emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hookworm_emission.png"),
-                  traits: new List<Trait>() { Trait.KillsSurvivors }
+                  traits: new List<Trait>() { Trait.KillsSurvivors },
+                  defaultEvolutionName: "Angling Hookworm"
                   );
         }
     }

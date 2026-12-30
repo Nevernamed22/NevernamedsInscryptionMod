@@ -19,23 +19,23 @@ namespace NevernamedsInscryptionMod
             // Add the card
             CardInfo inf = CardSetupUtility.NewCard("De Bug",
                   "De Bug",
-              1,
-                 3,
-                  new List<CardMetaCategory> {   CardMetaCategory.GBCPlayable  }, //DONT FUCKING COPY THIS YOU NUMPTY
+              0,
+                 5,
+                  new List<CardMetaCategory> {   }, //DONT FUCKING COPY THIS YOU NUMPTY
                   CardTemple.Nature,
                   description: "What... is that?",
                   bloodCost: 0,
                   bonesCost: 0,
-                  gemsCost: new List<GemType>() {  },
+                  gemsCost: new List<GemType>() { },
                   defaultTex: tex,
-                  abilities: new List<Ability>() { GoldDigger.ability  },   
-                  tribes: new List<Tribe>() { },
-                  //variableStat: SanguineBond.specialStatIcon,
-                  //specialAbilities: new List<SpecialTriggeredAbility>() { SanguineBond.ability   },
+                  abilities: new List<Ability>() { Sneaky.ability  },   
+                  tribes: new List<Tribe>() {  },
+                  //variableStat: demo.specialStatIcon,
+                  //specialAbilities: new List<SpecialTriggeredAbility>() { demo.ability   },
                   emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/debug_emission.png"),
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/debug_pixel.png"),
-                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> {   }
-                  ).SetExtendedProperty("DrawSigilNumberToDraw", "2");
+                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                  ).SetExtendedProperty("MycologistMergedName", "Sporebugger");
 
             //inf.mods.Add(new CardModificationInfo() { gemify = true }); 
         }

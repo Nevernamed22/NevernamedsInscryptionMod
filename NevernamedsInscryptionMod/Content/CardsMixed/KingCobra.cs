@@ -30,8 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kingcobra_emission.png"),
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/kingcobra_pixel.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
-
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Emperor Cobra"
                 );
         }
     }

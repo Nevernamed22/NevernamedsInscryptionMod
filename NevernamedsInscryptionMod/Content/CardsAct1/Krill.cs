@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 specialAbilities: new List<SpecialTriggeredAbility>() { CrabDance.ability },
                 variableStat: CrabDance.specialStatIcon,
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/krill_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/krill_emission.png"),
+                defaultEvolutionName: "Kriller"
                 );
         }
     }

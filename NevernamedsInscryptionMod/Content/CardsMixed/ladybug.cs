@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Insect },
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/ladybug_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ladybug_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Ladybeetle"
                 );
         }
     }

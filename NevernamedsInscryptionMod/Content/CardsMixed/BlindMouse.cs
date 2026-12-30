@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blindmouse_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Blinder Mouse"
                 );
         }
     }

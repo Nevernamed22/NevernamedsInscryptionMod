@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/charredlump.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 decals: new List<Texture>() { Tools.LoadTex("NevernamedsInscryptionMod/Resources/Other/smokedecal.png") },
-                tribes: new List<Tribe>() {  }
+                tribes: new List<Tribe>() {  },
+                defaultEvolutionName: "Giant Lump"
                 );
         }
     }

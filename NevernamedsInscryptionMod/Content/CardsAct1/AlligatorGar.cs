@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -13,7 +14,26 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-            CardSetupUtility.NewCard("Nevernamed GarRoe",
+            
+
+           CardInfo alligatorGar = CardSetupUtility.NewCard("Nevernamed AlligatorGar",
+                "Alligator Gar",
+                2,
+                1,
+                new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer },
+                CardTemple.Nature,
+                description: "The ferocious Alligator Gar. It squirts out its toxic eggs when frightened.",
+                bloodCost: 2,
+                bonesCost: 0,
+                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/alligatorgar.png"),
+                abilities: new List<Ability>() { Ability.TailOnHit, },
+                tribes: new List<Tribe>() {  },
+                //defaultTailCard: "BeastNevernamed GarRoe",
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/alligatorgar_emission.png"),
+                defaultEvolutionName: "Gore Gar"
+                );
+
+            CardInfo garRoe = CardSetupUtility.NewCard("Nevernamed GarRoe",
                 "Gar Roe",
                 0,
                 1,
@@ -24,26 +44,13 @@ namespace NevernamedsInscryptionMod
                 bonesCost: 3,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/garroe.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/garroe_emission.png"),
-                abilities: new List<Ability>() {Caustic.ability, Ability.Evolve },
-                tribes: new List<Tribe>() {  },
-                defaultEvolutionCard: "BeastNevernamed AlligatorGar"
+                abilities: new List<Ability>() { Caustic.ability, Ability.Evolve },
+                tribes: new List<Tribe>() { }
+                //defaultEvolutionCard: "BeastNevernamed AlligatorGar"
                 );
 
-            CardSetupUtility.NewCard("Nevernamed AlligatorGar",
-                "Alligator Gar",
-                2,
-                1,
-                new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer },
-                CardTemple.Nature,
-                description: "The ferocious Alligator Gar. It squirts out it's toxic eggs when frightened.",
-                bloodCost: 2,
-                bonesCost: 0,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/alligatorgar.png"),
-                abilities: new List<Ability>() { Ability.TailOnHit, },
-                tribes: new List<Tribe>() {  },
-                defaultTailCard: "BeastNevernamed GarRoe",
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/alligatorgar_emission.png")
-                );
+            garRoe.SetEvolve(alligatorGar, 1);
+            alligatorGar.SetTail(garRoe);
         }
     }
 }

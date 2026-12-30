@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/camelspider.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed CamelSpider",
                 "Camel Spider",
                 2,
@@ -25,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "The Camel Spider... an unpleasant arachnid to even gaze upon.",
                 bloodCost: 0,
                 bonesCost: 5,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("camelspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("camelspider", true)),
                 abilities: new List<Ability>() { Fearsome.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/camelspider_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
                 );
         }

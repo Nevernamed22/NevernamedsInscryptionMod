@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent, Tribe.Squirrel },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/blackgiantsquirrel_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blackgiantsquirrel_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Gianter Squirrel"
                 );
         }
     }

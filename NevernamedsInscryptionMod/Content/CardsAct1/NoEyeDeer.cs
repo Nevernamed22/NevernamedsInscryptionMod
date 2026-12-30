@@ -29,7 +29,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Flighty.ability, UnfocusedStrike.ability },
                 tribes: new List<Tribe>() { Tribe.Hooved },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/noeyedeer_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Some Eye Deer"
                 );
         }
     }

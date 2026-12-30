@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vodyanoy.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Reptile },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vodyanoy_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vodyanoy_emission.png"),
+                defaultEvolutionName: "Uncle Vodyanoy"
                 );
         }
     }

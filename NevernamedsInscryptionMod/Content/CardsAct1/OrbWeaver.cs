@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/orbweaver.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed OrbWeaver",
                 "Orb Weaver",
                 1,
@@ -25,11 +22,12 @@ namespace NevernamedsInscryptionMod
                 description: "The dedicated Orb Weaver. It spins defensive webs as it moves across the board.",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("orbweaver")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("orbweaver", true)),
                 abilities: new List<Ability>() { Weaver.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/orbweaver_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Great Weaver"
                 );
         }
     }

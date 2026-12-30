@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/peccary.png"),
                 abilities: new List<Ability>() { Flighty.ability },
                 tribes: new List<Tribe>() { Tribe.Hooved },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/peccary_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/peccary_emission.png"),
+                defaultEvolutionName: "Impeccary"
                 );
         }
     }

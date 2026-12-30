@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/claw_left_emission.png"),
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/clawleft_pixel.png"),
                 abilities: new List<Ability>() { CrookedStrikeRight.ability, Claw.ability },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Greater Claw"
                 );
 
             CardSetupUtility.NewCard("Nevernamed GreatClawRight",
@@ -40,7 +41,8 @@ namespace NevernamedsInscryptionMod
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/claw_right_emission.png"),
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/clawright_pixel.png"),
                 abilities: new List<Ability>() { CrookedStrikeLeft.ability, Claw.ability },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Greater Claw"
                 );
 
             Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/karkinos.png");
@@ -62,7 +64,8 @@ namespace NevernamedsInscryptionMod
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/karkinos_pixel.png"),
                 overrideLeftClaw: "BeastNevernamed GreatClawLeft",
-                overrideRightClaw: "BeastNevernamed GreatClawRight"
+                overrideRightClaw: "BeastNevernamed GreatClawRight",
+                defaultEvolutionName: "Cancer"
                 );
         }
     }

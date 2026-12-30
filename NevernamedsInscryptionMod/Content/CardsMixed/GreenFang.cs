@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/greenfang_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/greenfang_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Digi"
                 );
         }
     }

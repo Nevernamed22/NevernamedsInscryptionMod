@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/coral.png"),
                 abilities: new List<Ability>() { Ability.Sharp, BloodFromStone.ability },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/coral_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/coral_emission.png"),
+                defaultEvolutionName: "OK Coral"
                 );
         }
     }

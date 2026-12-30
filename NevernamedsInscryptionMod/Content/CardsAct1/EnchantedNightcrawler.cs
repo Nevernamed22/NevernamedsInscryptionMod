@@ -27,8 +27,9 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() {  },
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/enchantednightcrawler_emission.png")
-                ).SetExtendedProperty("AlwaysValidForSigilTransfer", "true"); ;
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/enchantednightcrawler_emission.png"),
+                defaultEvolutionName: "Empowered Nightcrawler"
+                ).SetExtendedProperty("AlwaysValidForSigilTransfer", "true");
         }
     }
 }

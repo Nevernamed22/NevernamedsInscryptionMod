@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/prawn.png"),
                 abilities: new List<Ability>() { SinisterStrike.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/prawn_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/prawn_emission.png"),
+                defaultEvolutionName: "Brawny Prawn"
                 );
         }
     }

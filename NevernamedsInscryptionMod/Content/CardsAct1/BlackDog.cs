@@ -29,7 +29,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: tex,
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blackdog_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blackdog_emission.png"),
+                defaultEvolutionName: "Blackest Dog"
                 );
         }
     }

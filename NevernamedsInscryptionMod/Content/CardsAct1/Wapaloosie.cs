@@ -44,7 +44,8 @@ namespace NevernamedsInscryptionMod
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/wapaloosie_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
-                defaultFrozenCard: "BeastNevernamed WapaloosiePelt"
+                defaultFrozenCard: "BeastNevernamed WapaloosiePelt",
+                defaultEvolutionName: "Wapawinnie"
                 );
         }
     }

@@ -22,7 +22,7 @@ namespace NevernamedsInscryptionMod
                 2,
                 new List<CardMetaCategory> { CardMetaCategory.Rare, CardMetaCategory.GBCPlayable, CardMetaCategory.GBCPack },
                 CardTemple.Nature,
-                description: "A deadly pufferfish. Should you strike one of it's spines as you wade... you are in grave peril.",
+                description: "A deadly pufferfish. Should you strike one of its spines as you wade... you are in grave peril.",
                 bloodCost: 1,
                 bonesCost: 0,
                 abilities: new List<Ability>() { SubaquaticSpines.ability, Ability.Deathtouch },

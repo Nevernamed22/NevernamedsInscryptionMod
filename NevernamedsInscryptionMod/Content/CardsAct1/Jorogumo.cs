@@ -23,10 +23,11 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { SpidersWeb.ability },
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/jorogumo.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("jorogumo")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("jorogumo", true)),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/jorogumo_emission.png")
+                defaultEvolutionName: "A Lady"
                 );
         }
     }

@@ -23,7 +23,7 @@ namespace NevernamedsInscryptionMod
                 2,
                 new List<CardMetaCategory> { CardMetaCategory.Rare },
                 CardTemple.Nature,
-                description: "A swarm of hungry locusts... it's fecundity can never be quelled...    ...do not test me [c:bR]Kaycee[c:].",
+                description: "A swarm of hungry locusts... its fecundity can never be quelled...    ...do not test me [c:bR]Kaycee[c:].",
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { },
@@ -32,7 +32,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Insect },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/locust_emission.png"),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                specialAbilities: new List<SpecialTriggeredAbility>() { InherentFecundity.ability  }
+                specialAbilities: new List<SpecialTriggeredAbility>() { InherentFecundity.ability  },
+                defaultEvolutionName: "Apollyon's Locust"
                 );
         }
     }

@@ -40,7 +40,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                 specialAbilities: new List<SpecialTriggeredAbility>() { SinEater.ability },
-                variableStat: SinEater.specialStatIcon
+                variableStat: SinEater.specialStatIcon,
+                defaultEvolutionName: "Cursed Teen"
                 );
         }
     }

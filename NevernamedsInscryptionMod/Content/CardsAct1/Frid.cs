@@ -31,10 +31,11 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/frid_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/frid_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
-                decals: new List<Texture>() { Plugin.raresignaturetex },
+                decals: new List<Texture>() {  },
                 defaultFrozenCard: "Boulder",
                 defaultTailCard: "Boulder",
-                overrideDamID: "Boulder"
+                overrideDamID: "Boulder",
+                defaultEvolutionName: "Awakened Frid"
                 );
         }
     }

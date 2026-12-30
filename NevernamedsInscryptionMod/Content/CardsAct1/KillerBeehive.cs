@@ -41,7 +41,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Ability.BeesOnHit },
                 tribes: new List<Tribe>() { Tribe.Insect },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/killerbeehive_emission.png"),
-                overrideBeesWithinID: "BeastNevernamed KillerBee"
+                overrideBeesWithinID: "BeastNevernamed KillerBee",
+                defaultEvolutionName: "Slaughterer Beehive"
                 );
         }
     }

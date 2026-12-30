@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crabspider.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed CrabSpider",
                 "Crab Spider",
                 1,
@@ -25,13 +22,13 @@ namespace NevernamedsInscryptionMod
                 description: "The hardy crab spider, it clings relentlessly to any source of food or warmth.",
                 bloodCost: 1,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crabspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crabspider", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("crabspider")),
                 abilities: new List<Ability>() { Ability.MoveBeside },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/crabspider_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crabspider_emission.png"),
-
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Srab Crider"
                 );
         }
     }

@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gadreel_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gadreel_emission.png"),
+                defaultEvolutionName: "The Serpent"
                 );
         }
     }

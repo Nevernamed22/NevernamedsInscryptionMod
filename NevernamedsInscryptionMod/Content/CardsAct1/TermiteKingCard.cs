@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { TermiteKing.ability, Landscaper.ability },
                 tribes: new List<Tribe>() { Tribe.Insect },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/termitekingcard_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Termite Emperor"
                 );
         }
     }

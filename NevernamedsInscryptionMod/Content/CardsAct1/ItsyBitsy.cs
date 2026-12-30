@@ -23,10 +23,11 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { Ability.SplitStrike, SplashDamage.ability },
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/itsybitsy.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("itsybitsy")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("itsybitsy", true)),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/itsybitsy_emission.png")
+                defaultEvolutionName: "Not So Itsy Bitsy"
                 );
         }
     }

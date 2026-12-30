@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { },
                 specialAbilities: new List<SpecialTriggeredAbility>() { Lithophile.ability },
                 variableStat: Lithophile.specialStatIcon,
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/piure_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/piure_emission.png"),
+                defaultEvolutionName: "Piure Boulder"
                 );
         }
     }

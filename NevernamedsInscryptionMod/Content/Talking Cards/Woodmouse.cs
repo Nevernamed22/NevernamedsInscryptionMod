@@ -99,7 +99,7 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { TemptingTarget.ability },
                 defaultTex: null,
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.AnimatedPortrait },
-                tribes: new List<Tribe>() { },
+                tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                 specialAbilities: new List<SpecialTriggeredAbility>() { ability }
                 );
         }

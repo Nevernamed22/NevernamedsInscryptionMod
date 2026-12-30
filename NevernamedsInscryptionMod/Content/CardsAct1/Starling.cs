@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 specialAbilities: new List<SpecialTriggeredAbility>() { BirdsOfAFeather.ability },
                 variableStat: BirdsOfAFeather.specialStatIcon,
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/starling_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/starling_emission.png"),
+                defaultEvolutionName: "Moonling"
                 );
         }
     }

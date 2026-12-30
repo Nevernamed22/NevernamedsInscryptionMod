@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crookedmouse.png"),
                 abilities: new List<Ability>() { Phantasmic.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crookedmouse_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crookedmouse_emission.png"),
+                defaultEvolutionName: "Very Crooked Mouse"
                 );
         }
     }

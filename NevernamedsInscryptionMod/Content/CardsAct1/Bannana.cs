@@ -15,17 +15,17 @@ namespace NevernamedsInscryptionMod
         {
             CardSetupUtility.NewCard("Nevernamed Bannana",
                 "Bannana",
-               2,
+                2,
                 1,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
                 CardTemple.Nature,
-                description: "Such a small, sweet spider... It couldn't hurt a fl- ...oh",
+                description: "Such a small, sweet spider... It couldn't hurt a fly... or perhaps not.",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bannana.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("bannana")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("bannana", true)),
                 abilities: new List<Ability>() { WaveringStrike.ability },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bannana_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

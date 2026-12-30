@@ -16,6 +16,10 @@ namespace NevernamedsInscryptionMod
         {
             Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/grue.png");
 
+
+            Texture2D eyesDecal = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Other/grue_decal_eyes.png");
+            Texture2D signatureDecal = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Other/grue_decal_signature.png");
+
             // Add the card
             CardSetupUtility.NewCard("Nevernamed Grue",
                 "Grue",
@@ -32,7 +36,9 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() {  },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/grue_emission.png"),
                 titleGraphic: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/grue_title.png"),
-                specialAbilities: new List<SpecialTriggeredAbility>() { GrueAttackColourOverride.ability }
+                specialAbilities: new List<SpecialTriggeredAbility>() { GrueAttackColourOverride.ability },
+                decals: new List<Texture>() { eyesDecal, signatureDecal },
+                preventSignature: true
                 );
         }
     }

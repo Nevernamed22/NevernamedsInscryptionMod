@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/heartofharts.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Hooved },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/heartofharts_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/heartofharts_emission.png"),
+                defaultEvolutionName: "Nightmare Heart"
                 );
         }
     }

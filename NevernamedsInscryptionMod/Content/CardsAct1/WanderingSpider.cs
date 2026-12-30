@@ -22,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "A consummate professional in the acquisition of prey.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/wanderingspider.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("wanderingspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("wanderingspider", true)),
                 abilities: new List<Ability>() { Summoner.ability },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/wanderingspider_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

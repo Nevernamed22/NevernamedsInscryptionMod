@@ -26,8 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/zmeu.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/zmeu_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
-                tribes: new List<Tribe>() { Tribe.Reptile }
-
+                tribes: new List<Tribe>() { Tribe.Reptile },
+                defaultEvolutionName: "The Prince"
                 );
         }
     }

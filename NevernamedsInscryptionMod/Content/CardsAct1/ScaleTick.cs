@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/scaletick_pixel.png"),
                 abilities: new List<Ability>() { Ability.LatchDeathShield },
                 tribes: new List<Tribe>() {  NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/scaletick_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/scaletick_emission.png"),
+                defaultEvolutionName: "Large Scale Tick"
                 );
         }
     }

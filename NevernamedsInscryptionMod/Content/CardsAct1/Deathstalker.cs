@@ -22,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "The deathstalker scorpion. It's tail packs a potent venom.",
                 bonesCost: 5,
                 //energyCost: 2,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/deathstalker.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("deathstalker")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("deathstalker", true)),
                 abilities: new List<Ability>() { Ability.Deathtouch },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/deathstalker_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

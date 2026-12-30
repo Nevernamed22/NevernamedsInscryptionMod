@@ -18,7 +18,7 @@ namespace NevernamedsInscryptionMod
                   "Curruid",
                   2,
                  6,
-                  new List<CardMetaCategory> { CardMetaCategory.Rare },
+                  new List<CardMetaCategory> { CardMetaCategory.Rare, CardMetaCategory.GBCPack, CardMetaCategory.GBCPlayable },
                   CardTemple.Nature,
                   description: "Clawed lord of the waves, the Curruid has but one blind spot.",
                   bloodCost: 3,
@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                   defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/curruid.png"),
                   appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                   tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                  emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/curruid_emission.png")
+                  emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/curruid_emission.png"),
+               pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/curruid_pixel.png")
                   );
         }
     }

@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -13,9 +14,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/dyingspider.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed DyingSpider",
                 "Dying Spider",
                 0,
@@ -25,13 +23,13 @@ namespace NevernamedsInscryptionMod
                 description: "A poor arachnid, caught in the throws of death. I will allow you to play it for free.",
                 bloodCost: 0,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("dyingspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("dyingspider", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("dyingspider")),
                 abilities: new List<Ability>() { Doomed.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/dyingspider_emission.png"),
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/dyingspider_pixel.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
-                );
+                ).SetExtendedProperty("ExcludeFromFairHand", "True");
         }
     }
 }

@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/masok_emission.png"),
-                preventSigilVictim: true
+                preventSigilVictim: true,
+                defaultEvolutionName: "Masokist"
                 );
         }
     }

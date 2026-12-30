@@ -23,10 +23,10 @@ namespace NevernamedsInscryptionMod
                 description: "The crafty sicarius spider... it buries itself beneath the sand for protection.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/sicarius.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("sicarius")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("sicarius", true)),
                 abilities: new List<Ability>() { Obedient.ability, TransformerCustom.ability },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/sicarius_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 ).SetExtendedProperty("CustomTransformerTransformation", "BeastNevernamed SicariusBuried");
 
             CardSetupUtility.NewCard("Nevernamed SicariusBuried",
@@ -38,10 +38,10 @@ namespace NevernamedsInscryptionMod
                 description: "The crafty sicarius spider... it buries itself beneath the sand for protection.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/sicariusburied.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("sicariusburied")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("sicariusburied", true)),
                 abilities: new List<Ability>() { Ability.Sentry, TransformerCustom.ability },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/sicariusburied_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 ).SetExtendedProperty("CustomTransformerTransformation", "BeastNevernamed Sicarius");
         }
     }

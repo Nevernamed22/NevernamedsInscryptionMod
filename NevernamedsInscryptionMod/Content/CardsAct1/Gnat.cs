@@ -29,7 +29,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() {  Ability.Flying, TuckAndRoll.ability },
                 tribes: new List<Tribe>() { Tribe.Insect },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gnat_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Giant Gnat"
                 );
         }
     }

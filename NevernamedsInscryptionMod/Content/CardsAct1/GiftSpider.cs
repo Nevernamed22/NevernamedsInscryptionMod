@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/giftspider.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed GiftSpider",
                 "Gift Spider",
                 1,
@@ -25,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "A humble spider. It comes bearing a gift.",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("giftspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("giftspider", true)),
                 abilities: new List<Ability>() { GiftBearerCustom.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/giftspider_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
                 );
         }

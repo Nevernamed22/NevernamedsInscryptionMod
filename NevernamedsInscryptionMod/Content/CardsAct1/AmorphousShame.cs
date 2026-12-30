@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/amorphousshame.png"),
                 abilities: new List<Ability>() { PunchingBag.ability },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/amorphousshame_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/amorphousshame_emission.png"),
+                defaultEvolutionName: "Great Shame"
                 );
         }
     }

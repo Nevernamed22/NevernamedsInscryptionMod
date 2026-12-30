@@ -13,26 +13,22 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/lengspider.png");
-
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed LengSpider",
                 "Leng Spider",
                 2,
                 3,
                 new List<CardMetaCategory> { CardMetaCategory.Rare, CardMetaCategory.GBCPlayable, CardMetaCategory.GBCPack },
                 CardTemple.Nature,
-                description: "The vicious otherworldly spider of leng. It salivates with venom for it's next feast...",
+                description: "The vicious otherworldly spider of leng. It salivates with venom for its next feast...",
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { Ability.Deathtouch, Ability.GainAttackOnKill },
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("lengspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("lengspider", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("lengspider")),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                decals: new List<Texture>() { Plugin.raresignaturetex },
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/lengspider_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/lengspider_emission.png")
+                decals: new List<Texture>() { Plugin.raresignaturetex }
                 );
         }
     }

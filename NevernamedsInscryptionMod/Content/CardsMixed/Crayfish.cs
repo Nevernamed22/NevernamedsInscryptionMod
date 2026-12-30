@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crayfish.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed CrayfishBi",
                 "Crayfish",
                 1,
@@ -25,30 +22,29 @@ namespace NevernamedsInscryptionMod
                 description: "The unrelenting crayfish. It changes the orientation of it's claws each turn.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crayfish")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crayfish", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("crayfish")),
                 abilities: new List<Ability>() { TransformerCustom.ability, Ability.SplitStrike },
-                tribes: new List<Tribe>() { NevernamedsTribes.Crustacean  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crayfish_emission.png"),
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/crayfish_pixel.png"),
+                tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 transformerForm: "BeastNevernamed CrayfishDuo"
                 );
 
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed CrayfishDuo",
                 "Crayfish",
                 1,
                 3,
-                new List<CardMetaCategory> {  },
+                new List<CardMetaCategory> { },
                 CardTemple.Nature,
                 description: "",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crayfish")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("crayfish", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("crayfish")),
                 abilities: new List<Ability>() { TransformerCustom.ability, Ability.DoubleStrike },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/crayfish_emission.png"),
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/crayfish_pixel.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 transformerForm: "BeastNevernamed CrayfishBi"
                 );

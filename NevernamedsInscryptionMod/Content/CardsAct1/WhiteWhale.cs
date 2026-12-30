@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/whitewhale.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/whitewhale_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/whitewhale_emission.png"),
+                defaultEvolutionName: "Heart of the Sea"
                 );
         }
     }

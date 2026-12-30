@@ -32,7 +32,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/dingo_pixel.png"),
                 tribes: new List<Tribe>() { Tribe.Canine },
                 specialAbilities: new List<SpecialTriggeredAbility>() { Boned.ability },
-                variableStat: Boned.specialStatIcon
+                variableStat: Boned.specialStatIcon,
+                defaultEvolutionName: "Dingo-go"
                 );
         }
     }

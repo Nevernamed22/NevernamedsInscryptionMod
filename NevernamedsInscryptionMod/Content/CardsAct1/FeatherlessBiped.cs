@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/featherlessbiped.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Bird },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/featherlessbiped_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/featherlessbiped_emission.png"),
+                defaultEvolutionName: "Modern Man"
                 );
 
             Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/featherlessbiped.png");

@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CustomAppearances.RareTerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout },
                 traits: new List<Trait>() { Trait.Terrain },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/cagedbeasts_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/cagedbeasts_emission.png"),
+                defaultEvolutionName: "Desperate Beasts"
                 );
         }
     }

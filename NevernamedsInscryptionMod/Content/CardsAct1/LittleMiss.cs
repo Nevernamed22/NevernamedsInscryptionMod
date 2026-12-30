@@ -23,10 +23,11 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { SplitSentry.ability, Sentriple.ability },
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/littlemiss.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("littlemiss")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("littlemiss", true)),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/littlemiss_emission.png")
+                defaultEvolutionName: "Miss Muffet"
                 );
         }
     }

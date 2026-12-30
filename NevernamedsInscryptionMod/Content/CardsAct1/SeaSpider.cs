@@ -19,13 +19,13 @@ namespace NevernamedsInscryptionMod
                 1,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
                 CardTemple.Nature,
-                description: "The peculiar Sea Spider. Not arachnid, nor crustacean. It's organs are stored in it's legs",
+                description: "The peculiar Sea Spider. Not arachnid, nor crustacean. Its organs are stored in its legs",
                 bloodCost: 1,
                 bonesCost: 2,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/seaspider.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("seaspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("seaspider", true)),
                 abilities: new List<Ability>() { Ability.SplitStrike, Ability.Sharp },
-                tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/seaspider_emission.png")
+                tribes: new List<Tribe>() { }
                 );
         }
     }

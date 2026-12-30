@@ -22,7 +22,8 @@ namespace NevernamedsInscryptionMod
                tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                description: "",
                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ratling.png"),
-               emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ratling_emission.png")
+               emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ratling_emission.png"),
+               defaultEvolutionName: "Giant Ratling"
                );
 
             CardSetupUtility.NewCard("Nevernamed Labrats",

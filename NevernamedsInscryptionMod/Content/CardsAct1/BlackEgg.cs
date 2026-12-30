@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/blackegg.png"),
                 abilities: new List<Ability>() { NatureOfTheBeast.ability },
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground},
-                tribes: new List<Tribe>() {  }
+                tribes: new List<Tribe>() {  },
+                defaultEvolutionName: "Void Egg"
                 );
         }
     }

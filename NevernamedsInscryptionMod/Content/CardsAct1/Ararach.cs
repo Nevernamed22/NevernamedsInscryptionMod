@@ -23,10 +23,11 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 0,
                 bonesCost: 5,
                 abilities: new List<Ability>() { ChaosStrike.ability },
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ararach.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("ararach")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("ararach", true)),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ararach_emission.png")
+                defaultEvolutionName: "Arararararach"
                 );
         }
     }

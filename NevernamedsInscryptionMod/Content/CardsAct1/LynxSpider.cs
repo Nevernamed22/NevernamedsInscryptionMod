@@ -22,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "The lynx spider is always proactive in its hunt.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/lynxspider.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("lynxspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("lynxspider", true)),
                 abilities: new List<Ability>() { Wriggle.ability },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/lynxspider_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

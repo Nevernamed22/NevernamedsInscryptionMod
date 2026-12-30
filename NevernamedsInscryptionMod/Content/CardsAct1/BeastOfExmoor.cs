@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/beastofexmoor.png"),
                 abilities: new List<Ability>() { Immaterial.ability, Harbinger.ability },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/beastofexmoor_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/beastofexmoor_emission.png"),
+                defaultEvolutionName: "Big Cat"
                 );
         }
     }

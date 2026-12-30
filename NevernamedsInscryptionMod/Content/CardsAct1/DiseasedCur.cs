@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/diseasedcur_pixel.png"),
                 abilities: new List<Ability>() { Ability.LatchBrittle },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/diseasedcur_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/diseasedcur_emission.png"),
+                defaultEvolutionName: "Bolstered Cur"
                 );
         }
     }

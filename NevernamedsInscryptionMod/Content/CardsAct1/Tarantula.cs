@@ -22,10 +22,10 @@ namespace NevernamedsInscryptionMod
                 description: "Among the most amicable of spiders.",
                 bloodCost: 0,
                 bonesCost: 5,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/tarantula.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("tarantula")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("tarantula", true)),
                 abilities: new List<Ability>() { FowlPlay.ability, Ability.MoveBeside },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/tarantula_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/springytail_pixel.png"),
                 abilities: new List<Ability>() { Ability.WhackAMole, },
                 tribes: new List<Tribe>() { Tribe.Reptile },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Springier Tail"
                 );
 
 
@@ -39,7 +40,7 @@ namespace NevernamedsInscryptionMod
                 4,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, CardMetaCategory.GBCPlayable, CardMetaCategory.GBCPack },
                 CardTemple.Nature,
-                description: "A remarkably hefty reptile. It's tail writhes with exceptional vigour.",
+                description: "A remarkably hefty reptile. Its tail writhes with exceptional vigour.",
                 bloodCost: 2,
                 bonesCost: 0,
                 defaultTex: tex,
@@ -49,7 +50,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/thicklizard_pixel.png"),
                 defaultTailCard: "BeastNevernamed SpringyTail",
                 tailLostTexture: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/thicklizard_tailless.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Thicker Lizard"
                 );
         }
     }

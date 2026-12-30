@@ -24,7 +24,8 @@ namespace NevernamedsInscryptionMod
                 bonesCost: 0,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bandito.png"),
                 abilities: new List<Ability>() { Enraged.ability, Cheater.ability },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bandito_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bandito_emission.png"),
+                defaultEvolutionName: "Bandito7"
                 );
         }
     }

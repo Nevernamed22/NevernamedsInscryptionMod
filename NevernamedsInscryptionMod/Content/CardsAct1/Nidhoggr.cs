@@ -32,7 +32,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/nithhoggr_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/nidhoggr_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/nidhoggr_emission.png"),
+                defaultEvolutionName: "Ancient Nithhoggr"
                 );
         }
     }

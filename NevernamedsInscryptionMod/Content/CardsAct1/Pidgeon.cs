@@ -14,7 +14,7 @@ namespace NevernamedsInscryptionMod
         public static void Init()
         {
             CardSetupUtility.NewCard("Nevernamed Pidgeon",
-                "Pidgeon",
+                "Pigeon",
                 1,
                 4,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },

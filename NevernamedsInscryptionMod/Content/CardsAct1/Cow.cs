@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/cow.png"),
                 abilities: new List<Ability>() { Stalwart.ability },
                 tribes: new List<Tribe>() { Tribe.Hooved },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/cow_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/cow_emission.png"),
+                defaultEvolutionName: "Holy Cow"
                 );
         }
     }

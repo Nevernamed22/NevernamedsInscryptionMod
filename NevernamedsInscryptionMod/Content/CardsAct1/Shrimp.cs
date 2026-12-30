@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/shrimp.png"),
                 abilities: new List<Ability>() { DexterStrike.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/shrimp_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/shrimp_emission.png"),
+                defaultEvolutionName: "Super Shrimp"
                 );
         }
     }

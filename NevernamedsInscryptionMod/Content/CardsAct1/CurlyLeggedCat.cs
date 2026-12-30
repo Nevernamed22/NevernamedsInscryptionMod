@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Ability.Sacrificial, Potent.ability },
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/curlyleggedcat_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/curlyleggedcat_emission.png"),
+                defaultEvolutionName: "Curliest Cat"
                 );
         }
     }

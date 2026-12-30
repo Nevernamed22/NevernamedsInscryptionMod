@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Flighty.ability, Ability.Flying, BombsAway.ability },
                 tribes: new List<Tribe>() { Tribe.Bird },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/gull_emission.png"),
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/gull_pixel.png")
+                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/gull_pixel.png"),
+                defaultEvolutionName: "Great Gull"
                 );
         }
     }

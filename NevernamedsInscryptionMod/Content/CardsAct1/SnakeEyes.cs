@@ -33,7 +33,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/snakeeyes_pixel.png"),
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 specialAbilities: new List<SpecialTriggeredAbility>() { DamageDice.ability },
-                variableStat: DamageDice.specialStatIcon
+                variableStat: DamageDice.specialStatIcon,
+                defaultEvolutionName: "Doomed Dragon"
                 );
         }
     }

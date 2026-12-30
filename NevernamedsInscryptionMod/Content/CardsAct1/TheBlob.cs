@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/theblob_emission.png"),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                specialAbilities: new List<SpecialTriggeredAbility>() { ContinualEvolution.ability }
+                specialAbilities: new List<SpecialTriggeredAbility>() { ContinualEvolution.ability },
+                defaultEvolutionName: "Biggest Blob"
                 ); 
         }
     }

@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -25,12 +26,12 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/Obelisks/mendingobelisk.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/Obelisks/mendingobelisk_emission.png"),
                 abilities: new List<Ability>() { TenderBond.ability, Ability.MadeOfStone },
-                traits: new List<Trait>() { NevernamedsTraits.Obelisk, Trait.Terrain },
+                traits: new List<Trait>() { Trait.Terrain },
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.TerrainBackground },
                 preventSigilVictim: true,
                 preventCampfire: true
 
-                );
+                ).SetExtendedProperty("ObeliskForMason", "True");
         }
     }
 }

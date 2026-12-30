@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/earlybird.png"),
                 abilities: new List<Ability>() { Ability.Flying, Eager.ability },
                 tribes: new List<Tribe>() { Tribe.Bird },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/earlybird_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/earlybird_emission.png"),
+                defaultEvolutionName: "Earlier Bird"
                 );
         }
     }

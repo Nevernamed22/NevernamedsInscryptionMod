@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vampirebat.png"),
                 abilities: new List<Ability>() { Ability.Flying, Gorge.ability },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vampirebat_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/vampirebat_emission.png"),
+                defaultEvolutionName: "Dhampir Bat"
                 );
         }
     }

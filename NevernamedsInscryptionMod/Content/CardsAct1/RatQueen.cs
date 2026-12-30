@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Kindred.ability },
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ratqueen_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ratqueen_emission.png"),
+                defaultEvolutionName: "Rat Empress"
                 );
         }
     }

@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Reptile },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/salamander_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
-                pixelTex : Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/salamander_pixel.png")
+                pixelTex : Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/salamander_pixel.png"),
+                defaultEvolutionName: "Super Salamander"
                 );
         }
     }

@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Endangered.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/methuselahmouse_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/methuselahmouse_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/methuselahmouse_emission.png"),
+                defaultEvolutionName: "Millennium Mouse"
                 );
         }
     }

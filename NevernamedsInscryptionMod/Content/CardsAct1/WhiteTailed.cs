@@ -13,22 +13,19 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/whitetailed.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed WhiteTailed",
                 "White-Tailed",
                 1,
                 3,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
                 CardTemple.Nature,
-                description: "The white-tailed spider. It's bite corrodes it's victim's flesh.",
+                description: "The white-tailed spider. Its bite corrodes its victim's flesh.",
                 bloodCost: 0,
                 bonesCost: 5,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("whitetailed")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("whitetailed", true)),
                 abilities: new List<Ability>() { Ability.WhackAMole, Caustic.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/whitetailed_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
                 );
         }

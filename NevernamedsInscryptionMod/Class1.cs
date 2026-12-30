@@ -23,7 +23,7 @@ namespace NevernamedsInscryptionMod
     {
         public const string PluginGuid = "nevernamedscustominscryptioncards";
         private const string PluginName = "Nevernamed's Deck";
-        private const string PluginVersion = "1.3.0.0";
+        private const string PluginVersion = "1.7.4.0";
         public static Texture2D signaturetex;
         public static Texture2D techsignature;
         public static Texture2D raresignaturetex;
@@ -54,29 +54,43 @@ namespace NevernamedsInscryptionMod
             AbilityManager.BaseGameAbilities.AbilityByID(Ability.QuadrupleBones).Info.canStack = true;
             AbilityManager.BaseGameAbilities.AbilityByID(Ability.DrawRabbits).Info.canStack = true;
             AbilityManager.BaseGameAbilities.AbilityByID(Ability.Loot).Info.canStack = true;
-            AbilityManager.BaseGameAbilities.AbilityByID(Ability.ActivatedStatsUp).Info.AddMetaCategories( new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.ActivatedStatsUp).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.ExplodeOnDeath).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.MoveBeside).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.LatchBrittle).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.LatchDeathShield).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.LatchExplodeOnDeath).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.Sentry).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.Sniper).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.SwapStats).Info.AddMetaCategories(new AbilityMetaCategory[] { AbilityMetaCategory.Part1Modular, AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.DoubleDeath).Info.AddMetaCategories(new AbilityMetaCategory[] {  AbilityMetaCategory.Part1Rulebook });
+            AbilityManager.BaseGameAbilities.AbilityByID(Ability.DoubleDeath).Info.SetRulebookName("Double Death");
 
             //Give static cards act 2 art
             CardManager.BaseGameCards.CardByName("!STATIC!GLITCH").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/staticpixel.png"));
             CardManager.BaseGameCards.CardByName("PackRat").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/packrat_pixel.png"));
             CardManager.BaseGameCards.CardByName("Boulder").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/boulder_pixel.png"));
+            CardManager.BaseGameCards.CardByName("Ijiraq").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/ijiraq_pixel.png"));
 
-
+            CardManager.BaseGameCards.CardByName("PeltHare").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/Terrain/rabbitpelt_pixel.png"));
+            CardManager.BaseGameCards.CardByName("PeltHare").AddAppearances(CustomAppearances.PixelForcedTerrainBackground);
+            CardManager.BaseGameCards.CardByName("PeltWolf").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/Terrain/wolfpelt_pixel.png"));
+            CardManager.BaseGameCards.CardByName("PeltWolf").AddAppearances(CustomAppearances.PixelForcedTerrainBackground);
+            CardManager.BaseGameCards.CardByName("PeltGolden").SetPixelPortrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/Terrain/goldenpelt_pixel.png"));
+            CardManager.BaseGameCards.CardByName("PeltGolden").AddAppearances(CustomAppearances.PixelGoldBackground);
 
             CardManager.BaseGameCards.CardByName("BatteryBot").SetExtendedProperty("GBCMycologistFusedVersion", "TechNevernamed SporenergyBot");
             CardManager.BaseGameCards.CardByName("Family").SetExtendedProperty("GBCMycologistFusedVersion", "DeadNevernamed TheSporekers");
             CardManager.BaseGameCards.CardByName("Warren").SetExtendedProperty("GBCMycologistFusedVersion", "BeastNevernamed Sporren");
             CardManager.BaseGameCards.CardByName("MasterOrlu").SetExtendedProperty("GBCMycologistFusedVersion", "WizardNevernamed MasterSporlu");
 
-            //CardManager.BaseGameCards.CardByName("Lice").metaCategories.Add(CardMetaCategory.GBCPlayable);
-            //CardManager.BaseGameCards.CardByName("Amalgam").metaCategories.Add(CardMetaCategory.GBCPlayable);
-
             arachnophobiaMode = base.Config.Bind<bool>("General", "Arachnophobia Mode", false, "Replaces the portraits of spider and spiderlike cards to be less realistic.");
+            encountersEnabled = base.Config.Bind<bool>("General", "Encounters Enabled", true, "Whether or not the custom encounters added by this mod can appear.");
+            terrainsEnabled = base.Config.Bind<bool>("General", "Terrains Enabled", true, "Whether or not the custom region terrains added by this mod can appear.");
 
             //HIDDEN ABILITIEs
             CreateCopyOnInsects.Init();
             LiliputianPileup.Init();
-            OpposedShifter.Init();
             GrueAttackColourOverride.Init();
             BoardWipe.Init();
             CreateCharredLump.Init();
@@ -88,6 +102,9 @@ namespace NevernamedsInscryptionMod
             BlankObelisk.Init();
             SquirrelObelisk.Init();
             MendingObelisk.Init();
+
+            DeBug.Init();
+            TestGhost.Init();
 
             //MIXED CARDS
             PoppingToad.Init();
@@ -106,7 +123,6 @@ namespace NevernamedsInscryptionMod
             KingCobra.Init();
             Capybara.Init();
             Leech.Init();
-            DeBug.Init();
             BloatedLeech.Init();
             Mayfly.Init();
             Goose.Init();
@@ -420,8 +436,21 @@ namespace NevernamedsInscryptionMod
             SeaMonk.Init();
             HisPresence.Init();
             LynxSpider.Init();
-
-            //ACT 1 ENERGY COST CARDS
+            MoreFish.Init();
+            Trunko.Init();
+            LambOfEight.Init();
+            KurinyiBog.Init();
+            Luison.Init();
+            Paua.Init();
+            StumpDen.Init();
+            Weasel.Init();
+            MooseCow.Init();
+            Gostak.Init();
+            SkunkApe.Init();
+            PlagueRat.Init();
+            MossMan.Init();
+            Claus.Init();
+            Barreleye.Init();
             Blockhead.Init();
             YellowSacSpider.Init();
             EggSac.Init();
@@ -474,6 +503,9 @@ namespace NevernamedsInscryptionMod
             Hagfish.Init();
             Bobcat.Init();
             TurtleFrog.Init();
+            GoldenRodent.Init();
+
+           // Chol.Init();
 
             //ACT 1 TALKING CARDS
 
@@ -490,7 +522,6 @@ namespace NevernamedsInscryptionMod
                 BrazenBull.Init();
                 HappyFaceSpider.Init();
             }
-
             //ACT 2 TALKING CARDS
             Keepers.Init();
 
@@ -506,7 +537,7 @@ namespace NevernamedsInscryptionMod
             BatTery.Init();
             MagicTrap.Init();
             Gembrain.Init();
-            EnergyCube.Init ();
+            EnergyCube.Init();
             CrookedWraith.Init();
             BustedBot.Init();
             CapybaraAct2.Init();
@@ -596,7 +627,6 @@ namespace NevernamedsInscryptionMod
             FisherMage.Init();
             Kodoku.Init();
             Nixie.Init();
-            TestGhost.Init();
             SpoonBender.Init();
             MagisterGeneral.Init();
             Merle.Init();
@@ -733,6 +763,9 @@ namespace NevernamedsInscryptionMod
             Jeweler.Init();
             Bloodstopper.Init();
             Anchimayen.Init();
+            MagicPorcupine.Init();
+            Resistor.Init();
+            Medic0.Init();
 
             //Make clear mox cost later
             MobiusGolem.Init();
@@ -783,6 +816,10 @@ namespace NevernamedsInscryptionMod
             TheSporekers.Init();
             MasterSporlu.Init();
 
+            //SECRET ACT 1 MYCOLOGIST MERGES
+            Speck.Init();
+            DeadHart.Init();
+
             //GRIMORA CARDS 
 
             //STARTER DECKS
@@ -791,83 +828,54 @@ namespace NevernamedsInscryptionMod
             //NODES
             //RareSacrifice.Init();
 
+            //Terrains
+            ThunderstruckTree.Init();
+            Bramble.Init();
+            Fossil.Init();
+            WaterHemlock.Init();
+            Menhir.Init();
+            PoisonIvy.Init();
+            Tumbleweed.Init();
+            Liana.Init();
 
+            //ENCOUNTERS
+            MayflyEncounter.Init();
+            ThickLizardEncounter.Init();
+            SimpleBoneCreaturesEncounter.Init();
+            MacracanthaEncounter.Init();
+            CrabEncounter.Init();
+            HouseOfMouseEncounter.Init();
+            SpringbokDoubleTeam.Init();
 
             CardManager.ModifyCardList += delegate (List<CardInfo> cards)
             {
-                if (Plugin.arachnophobiaMode.Value == true)
+                foreach (CardInfo card in cards)
                 {
-                    Debug.Log("Arachnophobia Mode Enabled: Modifying Spider Portraits");
-                    foreach (CardInfo idv in cards.FindAll(x => arachnophobiaModifications.ContainsKey(x.name)))
-                    {
-                        idv.ArachnophobiaMode(arachnophobiaModifications[idv.name]);
-                    }
+                    if (VanillaSpecialMycoForms.ContainsKey(card.name)) { card.SetExtendedProperty("MycologistMergedCardOverride", VanillaSpecialMycoForms[card.name]); }
+                    if (SigilariumCardsToAddSignature.Contains(card.name)) { card.AddSignature(); }
+                    if (SigilariumCardsToPoolOverride.ContainsKey(card.name)) { card.metaCategories.AddRange(SigilariumCardsToPoolOverride[card.name]); }
                 }
-                foreach (CardInfo idv in cards)
-                {
-                    if (idv.name == "SigilNevernamed MoreFish") { idv.metaCategories.Add(CardMetaCategory.Rare); }
-
-                    
-                }
-
                 return cards;
             };
 
             StartCoroutine(Late());
         }
-        public static Dictionary<string, string> arachnophobiaModifications = new Dictionary<string, string>()
+        public static List<string> SigilariumCardsToAddSignature = new List<string>()
         {
-            {"BeastNevernamed Anansi", "anansi"},
-            {"BeastNevernamed Ararach", "ararach"},
-            {"BeastNevernamed BlackWidow", "blackwidow"},
-            {"BeastNevernamed BrownRecluse", "brownrecluse"},
-            {"BeastNevernamed Bugbear", "bugbear"},
-            {"BeastNevernamed CamelSpider", "camelspider"},
-            {"BeastNevernamed CellarSpider", "cellarspider"},
-            {"BeastNevernamed CrabSpider", "crabspider"},
-            {"BeastNevernamed CrayfishDuo", "crayfish"},
-            {"BeastNevernamed CrayfishBi", "crayfish"},
-            {"BeastNevernamed Deathstalker", "deathstalker"},
-            {"BeastNevernamed DyingSpider", "dyingspider"},
-            {"BeastNevernamed Emmet", "emmet"},
-            {"BeastNevernamed GiftSpider", "giftspider"},
-            {"BeastNevernamed Huntsman", "huntsman"},
-            {"BeastNevernamed Isopod", "isopod"},
-            {"BeastNevernamed ItsyBitsy", "itsybitsy"},
-            {"BeastNevernamed Jorogumo", "jorogumo"},
-            {"BeastNevernamed JumpingSpider", "jumpingspider"},
-            {"BeastNevernamed Kokyangwuti", "kokyangwuti"},
-            {"BeastNevernamed LengSpider", "lengspider"},
-            {"BeastNevernamed LittleMiss", "littlemiss"},
-            {"BeastNevernamed LynxSpider", "lynxspider"},
-            {"BeastNevernamed Tarantula", "tarantula"},
-            {"BeastNevernamed Sicarius", "sicarius"},
-            {"BeastNevernamed SicariusBuried", "sicariusburied"},
-            {"BeastNevernamed Neocarus", "neocarus"},
-            {"BeastNevernamed NeocarusTwo", "neocarus"},
-            {"BeastNevernamed NeocarusThree", "neocarus"},
-            {"BeastNevernamed Macracantha", "macracantha"},
-            {"BeastNevernamed MacracanthaBi", "macracantha"},
-            {"BeastNevernamed MacracanthaTri", "macracantha"},
-            {"BeastNevernamed OrbWeaver", "orbweaver"},
-            {"BeastNevernamed SeaSpider", "seaspider"},
-            {"BeastNevernamed WhiteTailed", "whitetailed"},
-            {"BeastNevernamed WanderingSpider", "wanderingspider"},
-            {"BeastNevernamed Bannana", "bannana"},
-            {"BeastNevernamed Harvestman", "harvestman"},
-            {"BeastNevernamed YellowSacSpider", "yellowsacspider"},
+            "SigilNevernamed Mess",
+            "SigilNevernamed FoxKit",
+            "SigilNevernamed Fox"
         };
-        public static Dictionary<string, string> arachnophobiaModificationsPixel = new Dictionary<string, string>()
+        public static Dictionary<string, List<CardMetaCategory>> SigilariumCardsToPoolOverride = new Dictionary<string, List<CardMetaCategory>>()
         {
-            {"BeastNevernamed CrayfishDuo", "crayfish"},
-            {"BeastNevernamed CrayfishBi", "crayfish"},
-            {"BeastNevernamed DyingSpider", "dyingspider"},
-            {"BeastNevernamed Huntsman", "huntsman"},
-            {"BeastNevernamed Bugbear", "bugbear"},
-            {"BeastNevernamed Kokyangwuti", "kokyangwuti"},
-            {"BeastNevernamed Emmet", "emmet"},
-            {"BeastNevernamed CrabSpider", "crabspider"},
-            {"BeastNevernamed LengSpider", "lengspider"},
+            { "SigilNevernamed FoxKit", new List<CardMetaCategory>(){ CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer } },
+            { "SigilNevernamed Fox", new List<CardMetaCategory>(){ CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer } },
+        };
+
+        public static Dictionary<string, string> VanillaSpecialMycoForms = new Dictionary<string, string>()
+        {
+            { "Geck","BeastNevernamed Speck" },
+            { "RedHart","BeastNevernamed DeadHart" },
         };
 
         public static AssetBundle LoadBundle(string path)
@@ -876,12 +884,6 @@ namespace NevernamedsInscryptionMod
             {
                 return AssetBundle.LoadFromStream(s);
             }
-        }
-        private void Start()
-        {
-            //Encounters
-            MayflyEncounter.Init();
-            ThickLizardEncounter.Init();
         }
         public static IEnumerator Late()
         {
@@ -985,7 +987,19 @@ namespace NevernamedsInscryptionMod
             if (gems.Contains(GemType.Orange) != inf.gemsCost.Contains(GemType.Orange)) { inconsistency = false; }
             return inconsistency;
         }
+
+        public static string ArachnophobiaPortrait(string cardname, bool isEmission = false)
+        {
+            return $"NevernamedsInscryptionMod/Resources/{(Plugin.arachnophobiaMode.Value ? "ArachnophobiaMode" : "Cards")}/{cardname}{(Plugin.arachnophobiaMode.Value ? "phobia" : "")}{(isEmission ? "_emission" : "")}.png";
+        }
+        public static string ArachnophobiaPixelPortrait(string cardname)
+        {
+            return $"NevernamedsInscryptionMod/Resources/{(Plugin.arachnophobiaMode.Value ? "ArachnophobiaMode" : "PixelCards")}/{cardname}{(Plugin.arachnophobiaMode.Value ? "phobia" : "")}_pixel.png";
+        }
+
         internal static ConfigEntry<bool> arachnophobiaMode;
+        internal static ConfigEntry<bool> encountersEnabled;
+        internal static ConfigEntry<bool> terrainsEnabled;
 
         //P03Kaycees
         public static readonly CardMetaCategory P03KayceesWizardRegion = (CardMetaCategory)GuidManager.GetEnumValue<CardMetaCategory>("zorro.inscryption.infiniscryption.p03kayceerun", "WizardRegionCards");

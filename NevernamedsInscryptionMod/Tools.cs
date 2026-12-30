@@ -368,7 +368,7 @@ namespace NevernamedsInscryptionMod
         public static Texture2D LoadTex(string path)
         {
             byte[] imgBytes = ExtractEmbeddedResource(path);
-            Texture2D tex = new Texture2D(2, 2);
+            Texture2D tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
             tex.LoadImage(imgBytes);
             tex.filterMode = FilterMode.Point;
             return tex;

@@ -30,7 +30,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 variableStat: PackHunter.specialStatIcon,
                 specialAbilities: new List<SpecialTriggeredAbility>() { PackHunter.ability },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/jackal_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/jackal_emission.png"),
+                defaultEvolutionName: "Vicious Jackal"
                 );
         }
     }

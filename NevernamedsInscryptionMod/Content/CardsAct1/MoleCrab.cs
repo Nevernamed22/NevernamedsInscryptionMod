@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/molecrab.png"),
                 abilities: new List<Ability>() { Ability.WhackAMole, Snare.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/molecrab_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/molecrab_emission.png"),
+                defaultEvolutionName: "Moleman Crab"
                 );
         }
     }

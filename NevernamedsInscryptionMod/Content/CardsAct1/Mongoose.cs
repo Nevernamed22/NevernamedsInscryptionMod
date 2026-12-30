@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/mongoose.png"),
                 abilities: new List<Ability>() { Snakebite.ability },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/mongoose_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/mongoose_emission.png"),
+                defaultEvolutionName: "Master Mongoose"
                 );
         }
     }

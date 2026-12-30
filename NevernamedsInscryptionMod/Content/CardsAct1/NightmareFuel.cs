@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/nightmarefuel_pixel.png"),
                 abilities: new List<Ability>() { },
                 tribes: new List<Tribe>() {  },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Waking Nightmare Fuel"
                 );
         }
     }

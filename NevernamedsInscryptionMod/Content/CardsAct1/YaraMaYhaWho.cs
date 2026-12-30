@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 decals: new List<Texture>() { Plugin.raresignaturetex },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/yaramayawho_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/yaramayhawho_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Bloated Yara-Ma-Yha-Who"
                 );
         }
     }

@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macaque.png"),
                 abilities: new List<Ability>() { DeathSnatch.ability },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macaque_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macaque_emission.png"),
+                defaultEvolutionName: "Twisted Macaque"
                 );
         }
     }

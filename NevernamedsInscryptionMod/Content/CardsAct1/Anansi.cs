@@ -23,11 +23,12 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 2,
                 bonesCost: 0,
                 abilities: new List<Ability>() { },
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/anansi.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("anansi")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("anansi", true)),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/anansi_emission.png"),
-                allStrikesDoubled: true
+                allStrikesDoubled: true,
+                defaultEvolutionName: "Trickster God"
                 ) ;
         }
     }

@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/spinyape.png"),
                 abilities: new List<Ability>() { Ability.Sharp, Ability.MoveBeside },
                 tribes: new List<Tribe>() {  },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/spinyape_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/spinyape_emission.png"),
+                defaultEvolutionName: "Spinier Ape"
                 );
         }
     }

@@ -23,10 +23,10 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 0,
                 bonesCost: 3,
                 //energyCost: 3,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/yellowsacspider.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("yellowsacspider")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("yellowsacspider", true)),
                 abilities: new List<Ability>() { Ability.Brittle, Ability.LatchBrittle },
-                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/yellowsacspider_emission.png")
+                tribes: new List<Tribe>() { NevernamedsTribes.Arachnid }
                 );
         }
     }

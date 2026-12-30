@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Ability.Flying, BuzzOff.ability },
                 tribes: new List<Tribe>() { Tribe.Insect },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/mayflyswarm_emission.png"),
-                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/mayflyswarm_pixel.png")
+                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/mayflyswarm_pixel.png"),
+                 defaultEvolutionName: "Plague of Mayflies"
                 );
         }
     }

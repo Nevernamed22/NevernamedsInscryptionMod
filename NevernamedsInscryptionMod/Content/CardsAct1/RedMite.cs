@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Abstain.ability, Caustic.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 traits: new List<Trait>() { Trait.KillsSurvivors },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/redmite_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/redmite_emission.png"),
+                defaultEvolutionName: "Dead Mite"
                 );
         }
     }

@@ -24,7 +24,8 @@ namespace NevernamedsInscryptionMod
                 bonesCost: 0,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/fallenhugag.png"),
                 abilities: new List<Ability>() {  },
-                tribes: new List<Tribe>() { Tribe.Hooved }
+                tribes: new List<Tribe>() { Tribe.Hooved },
+                defaultEvolutionName: "Flailing Hugag"
                 );
 
             CardSetupUtility.NewCard("Nevernamed Hugag",

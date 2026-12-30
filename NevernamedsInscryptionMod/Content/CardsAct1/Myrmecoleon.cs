@@ -33,7 +33,8 @@ namespace NevernamedsInscryptionMod
                 tribes: new List<Tribe>() { Tribe.Insect },
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/myrmecoleon_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/myrmecoleon_emission.png"),
-                decals: new List<Texture>() { Plugin.raresignaturetex }
+                decals: new List<Texture>() { Plugin.raresignaturetex },
+                defaultEvolutionName: "True Ant Lion"
                 );
         }
     }

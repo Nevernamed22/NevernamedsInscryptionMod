@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Ability.Flying, Leaper.ability },
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { Tribe.Bird },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/skvader_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/skvader_emission.png"),
+                defaultEvolutionName: "Skvader Invader"
                 ).SetExtendedProperty("LeaperLeaveBehind", "Tail_Bird");
         }
     }

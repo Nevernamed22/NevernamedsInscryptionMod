@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/annoyingdog.png"),
                 abilities: new List<Ability>() { Ability.BuffEnemy },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/annoyingdog_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/annoyingdog_emission.png"),
+                defaultEvolutionName: "Toby"
                 );
         }
     }

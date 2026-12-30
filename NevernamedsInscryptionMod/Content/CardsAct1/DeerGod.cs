@@ -31,7 +31,8 @@ namespace NevernamedsInscryptionMod
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/deerlord_emission.png"),
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/deerlord_pixel.png"),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Deer God"
                 );
         }
     }

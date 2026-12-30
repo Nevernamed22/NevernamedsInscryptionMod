@@ -13,24 +13,22 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/huntsman.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed Huntsman",
                 "Huntsman",
                 2,
                 3,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, CardMetaCategory.GBCPack, CardMetaCategory.GBCPlayable },
                 CardTemple.Nature,
-                description: "The territorial huntsman. Adept at both avoiding danger and defending it's home.",
+                description: "The territorial huntsman. Adept at both avoiding danger and defending its home.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("huntsman")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("huntsman", true)),
+                pixelTex : Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("huntsman")),
                 abilities: new List<Ability>() { TuckAndRoll.ability, HomeRun.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/huntsman_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
-                pixelTex : Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/huntsman_pixel.png")
+                defaultEvolutionName: "Huntsmaniac"
                 );
         }
     }

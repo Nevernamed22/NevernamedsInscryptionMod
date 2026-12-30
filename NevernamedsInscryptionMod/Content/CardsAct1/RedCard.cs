@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -34,7 +35,7 @@ namespace NevernamedsInscryptionMod
                 preventSigilVictim: true,
                 preventSigilHost: true,
                 preventCampfire: true
-                );
+                ).SetExtendedProperty("ExcludeFromFairHand", "true");
         }
     }
 }

@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodreddog.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodreddog_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodreddog_emission.png"),
+                defaultEvolutionName: "Blood Red Punk"
                 );
         }
     }

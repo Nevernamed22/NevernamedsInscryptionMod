@@ -13,10 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kokyangwuti.png");
-
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed Kokyangwuti",
                 "Kokyangwuti",
                 1,
@@ -27,12 +23,13 @@ namespace NevernamedsInscryptionMod
                 bloodCost: 1,
                 bonesCost: 0,
                 abilities: new List<Ability>() { Ability.BuffNeighbours, Ability.MoveBeside },
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("kokyangwuti")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("kokyangwuti", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("kokyangwuti")),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/kokyangwuti_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/kokyangwuti_emission.png")
+                defaultEvolutionName: "Spider Grandmother"
                 );
         }
     }

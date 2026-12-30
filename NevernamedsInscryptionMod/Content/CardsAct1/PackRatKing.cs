@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                  appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.RareCardBackground },
                 tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                 specialAbilities: new List<SpecialTriggeredAbility>() { PackRatEater.ability },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/packratking_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/packratking_emission.png"),
+                defaultEvolutionName: "Pack Vortex"
                 );
         }
     }

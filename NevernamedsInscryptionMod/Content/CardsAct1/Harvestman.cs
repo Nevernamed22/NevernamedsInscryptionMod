@@ -13,23 +13,21 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/harvestman.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed Harvestman",
                 "Harvestman",
                 1,
                 1,
                 new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
                 CardTemple.Nature,
-                description: "The miniature harvestman arachnid. It's legs are not so long from up here...",
+                description: "The miniature harvestman arachnid. Its legs are not so long from up here...",
                 bloodCost: 0,
                 bonesCost: 4,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("harvestman")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("harvestman", true)),
                 abilities: new List<Ability>() { FringeStrike.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/harvestman_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Twisted Harvester"
                 );
         }
     }

@@ -21,7 +21,7 @@ namespace NevernamedsInscryptionMod
                 CardTemple.Nature,
                 description: "Often underestimated, the Bobcat will strike the moment it is played.",
                 bloodCost: 0,
-                bonesCost: 3,
+                bonesCost: 4,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bobcat.png"),
                 abilities: new List<Ability>() { PreemptiveStrike.ability },
                 tribes: new List<Tribe>() { },

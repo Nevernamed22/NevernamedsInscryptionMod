@@ -22,7 +22,8 @@ namespace NevernamedsInscryptionMod
                 description: "",
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/earthwormsegment_pixel.png"),
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/earthwormsegment.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground },
+                defaultEvolutionName: "Titanic Segment"
                 );
 
             // Add the card
@@ -42,7 +43,8 @@ namespace NevernamedsInscryptionMod
                   pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/giantearthworm_pixel.png"),
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/giantearthworm_emission.png"),
                 decals: new List<Texture>() { Plugin.raresignaturetex },
-                harbingerLeaveBehind: "BeastNevernamed EarthwormSegment"
+                harbingerLeaveBehind: "BeastNevernamed EarthwormSegment",
+                defaultEvolutionName: "Titanic Earthworm"
                 );
         }
     }

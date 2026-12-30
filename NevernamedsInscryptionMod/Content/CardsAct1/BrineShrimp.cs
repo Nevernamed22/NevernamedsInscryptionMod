@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Immaterial.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Crustacean },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/brineshrimp_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Sea Monkey"
                 );
         }
     }

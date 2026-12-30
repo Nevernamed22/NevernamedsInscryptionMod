@@ -25,8 +25,7 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hammerkop.png"),
                 abilities: new List<Ability>() { Deadbeat.ability },
                 tribes: new List<Tribe>() { Tribe.Bird },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hammerkop_emission.png"),
-                defaultEvolutionName: "Silver Bell"
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hammerkop_emission.png")
                 );
         }
     }

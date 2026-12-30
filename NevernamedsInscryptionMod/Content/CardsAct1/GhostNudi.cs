@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ghostnudi.png"),
                 abilities: new List<Ability>() { Gooey.ability, HaunterCustom.ability },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ghostnudi_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/ghostnudi_emission.png"),
+                defaultEvolutionName: "Poltergeist Nudi"
                 );
         }
     }

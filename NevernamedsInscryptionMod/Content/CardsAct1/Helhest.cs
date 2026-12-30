@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Burning.ability, Remove.ability },
                 traits: new List<Trait>() { Trait.Terrain },
                 tribes: new List<Tribe>() { },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CustomAppearances.RareTerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CustomAppearances.RareTerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout },
+                defaultEvolutionName: "Raging Helfire"
                 );
 
             CardSetupUtility.NewCard("Nevernamed Helhest",
@@ -44,7 +45,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Hooved },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/helhest_emission.png"),
-                phantasmicLeaveBehind: "BeastNevernamed Helfire"
+                phantasmicLeaveBehind: "BeastNevernamed Helfire",
+                defaultEvolutionName: "Hel's Fury"
                 );
         }
     }

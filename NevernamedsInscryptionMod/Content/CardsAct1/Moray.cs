@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/moray.png"),
                 abilities: new List<Ability>() { Ability.Submerge, Diver.ability },
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/moray_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/moray_emission.png"),
+                defaultEvolutionName: "More Moray"
                 );
         }
     }

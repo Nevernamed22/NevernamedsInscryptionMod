@@ -24,7 +24,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/Terrain/dungball.png"),
                 abilities: new List<Ability>() { Ability.StrafeSwap, Ability.DebuffEnemy, Remove.ability},
                 traits: new List<Trait>() { Trait.Terrain },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.TerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.TerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout },
+                defaultEvolutionName: "Scatamari"
                 );
 
             CardSetupUtility.NewCard("Nevernamed DungBeetle",

@@ -27,7 +27,7 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Ability.Sharp },
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance>() { CardAppearanceBehaviour.Appearance.TerrainBackground, CardAppearanceBehaviour.Appearance.TerrainLayout },
                 traits: new List<Trait>() { Trait.Terrain },
-                tribes: new List<Tribe>() { NevernamedsTribes.Rodent }
+                tribes: new List<Tribe>() {  }
                 );
 
             CardSetupUtility.NewCard("Nevernamed DireBeaver",
@@ -41,7 +41,7 @@ namespace NevernamedsInscryptionMod
                 bonesCost: 0,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/direbeaver.png"),
                 abilities: new List<Ability>() { Ability.CreateDams },
-                tribes: new List<Tribe>() {  },
+                tribes: new List<Tribe>() { NevernamedsTribes.Rodent },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/direbeaver_emission.png"),
                 overrideDamID: "BeastNevernamed DireDam"
                 );

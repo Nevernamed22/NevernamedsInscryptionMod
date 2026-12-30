@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -17,7 +18,7 @@ namespace NevernamedsInscryptionMod
             CardInfo inf = CardSetupUtility.NewCard("Nevernamed TestGhost",
                 "Test Ghost",
                 1,
-                1,
+                5,
                 new List<CardMetaCategory> { CardMetaCategory.GBCPlayable },
                 CardTemple.Undead,
                 description: "",
@@ -27,10 +28,10 @@ namespace NevernamedsInscryptionMod
                 gemsCost: new List<GemType>() { },
                 tribes: new List<Tribe>() {  },
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/testsquare.png"),
-                abilities: new List<Ability>() {  Ability.Brittle, DataBreach.ability },
+                abilities: new List<Ability>() { Startled.ability   },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/testghost_pixel.png"),
                   appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
-                );
+                ).SetExtendedProperty("StartledTransformation", "BeastNevernamed De Bug").SetExtendedProperty("ReflexiveTransformation", "BeastNevernamed De Bug");
             //inf.mods.Add(new CardModificationInfo() { gemify = true });
         }
     }

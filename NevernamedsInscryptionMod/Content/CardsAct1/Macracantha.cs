@@ -22,10 +22,11 @@ namespace NevernamedsInscryptionMod
                 description: "A most curious weaver. It cycles through attack styles when harmed.",
                 bloodCost: 1,
                 bonesCost: 2,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("macracantha")),
                 abilities: new List<Ability>() { Twister.ability, Ability.SplitStrike },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 twisterForm: "BeastNevernamed MacracanthaTri"
                 );
@@ -39,10 +40,11 @@ namespace NevernamedsInscryptionMod
                 description: "A most curious weaver. It cycles through attack styles when harmed.",
                 bloodCost: 1,
                 bonesCost: 2,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("macracantha")),
                 abilities: new List<Ability>() { Twister.ability, Ability.TriStrike },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 twisterForm: "BeastNevernamed Macracantha"
                 );
@@ -51,15 +53,16 @@ namespace NevernamedsInscryptionMod
                 "Macracantha",
                 1,
                 3,
-                new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, },
+                new List<CardMetaCategory> { CardMetaCategory.ChoiceNode, CardMetaCategory.TraderOffer, CardMetaCategory.GBCPack, CardMetaCategory.GBCPlayable },
                 CardTemple.Nature,
                 description: "A most curious weaver. It cycles through attack styles when harmed.",
                 bloodCost: 1,
                 bonesCost: 2,
-                defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha.png"),
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha")),
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("macracantha", true)),
+                pixelTex: Tools.LoadTex(Plugin.ArachnophobiaPixelPortrait("macracantha")),
                 abilities: new List<Ability>() { Twister.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/macracantha_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 twisterForm: "BeastNevernamed MacracanthaBi"
                 );

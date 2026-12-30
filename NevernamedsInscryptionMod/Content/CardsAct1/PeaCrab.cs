@@ -53,7 +53,8 @@ namespace NevernamedsInscryptionMod
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/peacrab_pixel.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
                 overrideLeftClaw: "BeastNevernamed PeaClawLeft",
-                overrideRightClaw: "BeastNevernamed PeaClawRight"
+                overrideRightClaw: "BeastNevernamed PeaClawRight",
+                defaultEvolutionCard: "BeastNevernamed Crab"
                 );
         }
     }

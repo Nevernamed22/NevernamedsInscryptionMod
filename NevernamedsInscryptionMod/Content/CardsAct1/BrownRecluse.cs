@@ -13,9 +13,6 @@ namespace NevernamedsInscryptionMod
     {
         public static void Init()
         {
-
-            Texture2D tex = Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/brownrecluse.png");
-            // Add the card
             CardSetupUtility.NewCard("Nevernamed BrownRecluse",
                 "Brown Recluse",
                 2,
@@ -25,12 +22,13 @@ namespace NevernamedsInscryptionMod
                 description: "The unassuming Brown Recluse. It attacks when threatened.",
                 bloodCost: 2,
                 bonesCost: 0,
-                defaultTex: tex,
+                defaultTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("brownrecluse")),
                 abilities: new List<Ability>() { ReturnStrike.ability },
                 tribes: new List<Tribe>() { NevernamedsTribes.Arachnid },
 
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/brownrecluse_emission.png"),
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                emissionTex: Tools.LoadTex(Plugin.ArachnophobiaPortrait("brownrecluse", true)),
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Rancorous Recluse"
                 );
         }
     }

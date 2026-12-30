@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { WaterborneLatch.ability },
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/colossalsquid.png"),
                 tribes: new List<Tribe>() { },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/colossalsquid_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/colossalsquid_emission.png"),
+                defaultEvolutionName: "Outrageous Squid"
                 );
         }
     }

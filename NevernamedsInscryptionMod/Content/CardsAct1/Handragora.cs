@@ -28,7 +28,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: tex,
                 abilities: new List<Ability>() { ClawingHand.ability, },
                 tribes: new List<Tribe>() { },
-                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { }
+                appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { },
+                defaultEvolutionName: "Handraugr"
                 );
 
             CardSetupUtility.NewCard("Nevernamed HandragoraAct2",

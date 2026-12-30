@@ -25,7 +25,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/talbot.png"),
                 abilities: new List<Ability>() { Bonefed.ability },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/talbot_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/talbot_emission.png"),
+                defaultEvolutionName: "Tallbot"
                 );
         }
     }

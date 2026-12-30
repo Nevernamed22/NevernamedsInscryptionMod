@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/canopichawk.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Bird },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/canopichawk_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/canopichawk_emission.png"),
+                defaultEvolutionName: "Third Pet"
                 );
         }
     }

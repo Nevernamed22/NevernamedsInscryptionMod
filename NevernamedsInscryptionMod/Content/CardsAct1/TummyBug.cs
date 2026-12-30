@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                   defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/tummybug.png"),
                   appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                   tribes: new List<Tribe>() { Tribe.Insect },
-                  emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/tummybug_emission.png")
+                  emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/tummybug_emission.png"),
+                  defaultEvolutionName: "Nasty Bug"
                   );           
         }
     }

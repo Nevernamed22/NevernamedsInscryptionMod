@@ -6,10 +6,11 @@ using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
 using HarmonyLib;
+using static Mono.Security.Cryptography.PKCS8;
 
 namespace NevernamedsInscryptionMod
 {
-    class CardSetupUtility
+    public static class CardSetupUtility
     {
         public static Dictionary<Tribe, string> TribalTailDefault = new Dictionary<Tribe, string>()
         {
@@ -37,7 +38,7 @@ namespace NevernamedsInscryptionMod
             string overrideRabbitHoleSpawn = null, string overrideAntSpawnerSpawn = null, string overrideBellistID = null, string overrideBellistBlockedDialogue = null, string overrideSquirrelShedderId = null, string overrideSkeletonCrewID = null, string overrideBeesWithinID = null,
             string twisterForm = null, string transformerForm = null, string overrideLeftClaw = null, string overrideRightClaw = null, string customDoomedLifespan = null, string customGutSpewerGuts = null, string customExplodingCorpseGuts = null, string customOrganThiefGuts = null,
             string harbingerLeaveBehind = null, string tramplerLeaveBehind = null, string flightyLeaveBehind = null, string parthenogenesisOverride = null, string sigilShedderDef = null, bool preventBones = false, bool preventCampfire = false, bool preventSigilVictim = false, bool preventSigilHost = false, bool customGiftBearerSpawnsRares = false,
-           string erraticLeaveBehind = null, bool preventPlay = false, string fatalFlankDef = null, bool allStrikesDoubled = false, string phantasmicLeaveBehind = null, bool preventCampfireHealth = false, bool preventCampfireDamage = false, string venatorForm = null, string bloodbornForm = null)
+           string erraticLeaveBehind = null, bool preventPlay = false, string fatalFlankDef = null, bool allStrikesDoubled = false, string phantasmicLeaveBehind = null, bool preventCampfireHealth = false, bool preventCampfireDamage = false, string venatorForm = null, string bloodbornForm = null, bool isGemified = false)
         {
             internalName = internalName.Replace("Nevernamed ", "");
             internalName = $"{(templeToPrefix.ContainsKey(temple) ? templeToPrefix[temple] : "Nevernamed")} {internalName}";
@@ -131,27 +132,33 @@ namespace NevernamedsInscryptionMod
             List<Texture> finalDecals = new List<Texture>();
             if (temple == CardTemple.Tech) { finalDecals.AddRange(new List<Texture>() { Plugin.blankDecal, Plugin.blankDecal2 }); }
             if (decals != null) finalDecals.AddRange(decals);
-            if (!preventSignature)
+            if (preventSignature)
             {
-                if (temple == CardTemple.Nature)
-                {
-                    if (appearanceBehaviour != null && appearanceBehaviour.Contains(CardAppearanceBehaviour.Appearance.RareCardBackground)) finalDecals.Add(Plugin.raresignaturetex);
-                    else finalDecals.Add(Plugin.signaturetex);
-                }
-                else if (temple == CardTemple.Tech)
-                {
-                    finalDecals.Add(Plugin.techsignature);
-                }
+                newInfo.AddSignature();
             }
             newInfo.decals = finalDecals;
 
             if (appearanceBehaviour != null) newInfo.AddAppearances(appearanceBehaviour.ToArray());
+            if (isGemified) newInfo.Mods.Add(new CardModificationInfo() { gemify = true });
 
             CardManager.Add((templeToPrefix.ContainsKey(temple) ? templeToPrefix[temple] : "Nevernamed"), newInfo);
 
             //Debug.Log($"Added card: {newInfo.name}");
 
             return newInfo;
+        }
+        public static void AddSignature(this CardInfo inf)
+        {
+            if (inf.decals == null) { inf.decals = new List<Texture>(); }
+            if (inf.temple == CardTemple.Nature)
+            {
+                if (inf.appearanceBehaviour != null && inf.appearanceBehaviour.Contains(CardAppearanceBehaviour.Appearance.RareCardBackground)) inf.decals.Add(Plugin.raresignaturetex);
+                else inf.decals.Add(Plugin.signaturetex);
+            }
+            else if (inf.temple == CardTemple.Tech)
+            {
+                inf.decals.Add(Plugin.techsignature);
+            }
         }
     }
 }

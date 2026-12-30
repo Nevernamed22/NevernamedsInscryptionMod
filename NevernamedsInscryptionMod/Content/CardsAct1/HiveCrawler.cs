@@ -27,7 +27,8 @@ namespace NevernamedsInscryptionMod
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.RareCardBackground, },
                 tribes: new List<Tribe>() { Tribe.Insect, NevernamedsTribes.Crustacean },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/hivecrawler_pixel.png"),
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hivecrawler_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hivecrawler_emission.png"),
+                defaultEvolutionName: "Hive Hauler"
                 );
         }
     }

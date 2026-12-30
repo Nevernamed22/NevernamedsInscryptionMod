@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 abilities: new List<Ability>() { Burning.ability },
                 pixelTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/PixelCards/hotdog_pixel.png"),
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hotdog_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/hotdog_emission.png"),
+                defaultEvolutionName: "Hotter Dog"
                 );
         }
     }

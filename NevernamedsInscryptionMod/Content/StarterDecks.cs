@@ -94,6 +94,20 @@ namespace NevernamedsInscryptionMod
 
             StarterDeckManager.Add("nevernamedscustominscryptioncards", ChaosCardStarters, unlockLevel: 4);
 
+            StarterDeckInfo IjiraqStarters = ScriptableObject.CreateInstance<StarterDeckInfo>();
+            IjiraqStarters.title = "IjiraqStarters";
+            IjiraqStarters.iconSprite = Tools.GenerateAct2Portrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/StarterDecks/ijiraqdeck.png"));
+            IjiraqStarters.cards = new List<CardInfo>() { CardLoader.GetCardByName("Skunk"), CardLoader.GetCardByName("BeastNevernamed Cobra"), CardLoader.GetCardByName("Bullfrog"), CardLoader.GetCardByName("Ijiraq") };
+
+            StarterDeckManager.Add("nevernamedscustominscryptioncards", IjiraqStarters, unlockLevel: 5);
+
+            StarterDeckInfo peltStarters = ScriptableObject.CreateInstance<StarterDeckInfo>();
+            peltStarters.title = "PeltStarters";
+            peltStarters.iconSprite = Tools.GenerateAct2Portrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/StarterDecks/peltdeck.png"));
+            peltStarters.cards = new List<CardInfo>() { CardLoader.GetCardByName("PeltHare"), CardLoader.GetCardByName("PeltWolf"), CardLoader.GetCardByName("PeltGolden") };
+
+            StarterDeckManager.Add("nevernamedscustominscryptioncards", peltStarters, unlockLevel: 12);
+
             /*    StarterDeckInfo LightStarters = ScriptableObject.CreateInstance<StarterDeckInfo>();
                 LightStarters.title = "LightStarters";
                 LightStarters.iconSprite = Tools.GenerateAct2Portrait(Tools.LoadTex("NevernamedsInscryptionMod/Resources/StarterDecks/lightdeck.png"));

@@ -6,6 +6,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 using NevernamedsSigils;
+using InscryptionAPI.Card;
 
 namespace NevernamedsInscryptionMod
 {
@@ -24,12 +25,12 @@ namespace NevernamedsInscryptionMod
                 bonesCost: 3,
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/Obelisks/squirrelobelisk.png"),
                 abilities: new List<Ability>() { FriendshipBond.ability, Ability.MadeOfStone },
-                traits: new List<Trait>() { NevernamedsTraits.Obelisk,  Trait.Terrain },
+                traits: new List<Trait>() { Trait.Terrain },
                 emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/Obelisks/squirrelobelisk_emission.png"),
                 appearanceBehaviour: new List<CardAppearanceBehaviour.Appearance> { CardAppearanceBehaviour.Appearance.TerrainBackground },
                 preventSigilVictim: true,
                 preventCampfire: true
-                );
+                ).SetExtendedProperty("ObeliskForMason", "True");
         }
     }
 }

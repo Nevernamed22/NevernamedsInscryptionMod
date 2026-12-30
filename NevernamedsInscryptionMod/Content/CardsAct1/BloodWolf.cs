@@ -26,7 +26,8 @@ namespace NevernamedsInscryptionMod
                 defaultTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodwolf.png"),
                 abilities: new List<Ability>() { BloodDependent.ability },
                 tribes: new List<Tribe>() { Tribe.Canine },
-                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodwolf_emission.png")
+                emissionTex: Tools.LoadTex("NevernamedsInscryptionMod/Resources/Cards/bloodwolf_emission.png"),
+                defaultEvolutionName: "Bloodier Wolf"
                 );
         }
     }
